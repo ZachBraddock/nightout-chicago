@@ -1,0 +1,20 @@
+{
+  "name": "nightout-chicago",
+  "version": "1.0.0",
+  "description": "Discover the hottest new bars and restaurants in Chicago neighborhoods",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.5.0"
+  }
+}
